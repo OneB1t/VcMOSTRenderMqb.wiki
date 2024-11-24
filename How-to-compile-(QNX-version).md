@@ -10,6 +10,7 @@ REQUIREMENTS: QNX SDK 6.5, GIT
 ![image](https://github.com/user-attachments/assets/b38fef2a-6b63-4835-aa09-93c201b96ae1)
 
 6. Select "Existing source into Workspace"
+
 ![image](https://github.com/user-attachments/assets/175f295d-cd5b-43a3-913b-eec0e5d9e6e3)
 7. Select folder into which you downloaded the git repository
 ![image](https://github.com/user-attachments/assets/ddcc6223-1664-4ceb-9bc0-78571c4a6675)
