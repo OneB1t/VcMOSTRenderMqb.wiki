@@ -4,8 +4,8 @@ REQUIREMENTS: Visual studio 2022, GIT
 ![image](https://github.com/user-attachments/assets/8539f209-6f32-47b2-9658-140e83724d34)
 
 2. Install GIT https://git-scm.com/downloads/win
-3. Download source codes from repository using git clone https://github.com/OneB1t/VcMOSTRenderMqb.git
-4. Open opengl-render-windows\QNXrendersimulator.sln
+3. Download source codes from repository using 'git clone https://github.com/OneB1t/VcMOSTRenderMqb.git'
+4. Open opengl-render-windows\QNXrendersimulator.sln from cloned repository
 
 5. Modify VNC server IP address inside the code to match some device with VNC server
 
