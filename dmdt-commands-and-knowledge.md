@@ -16,3 +16,4 @@ golf/passat old VC
         33      window          800  x 480      2               DISPLAYABLE_KOMBI_MAP_VIEW
         22      window          285  x 276      2               DISPLAYABLE_MAP_3D_INTERSECTION_VIEW
         23      window          285  x 276      2               DISPLAYABLE_MAP_JUNCTION_VIEW
+        3       window          800  x 480      2               ---
