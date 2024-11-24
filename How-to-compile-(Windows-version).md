@@ -11,7 +11,7 @@ REQUIREMENTS: Visual studio 2022, GIT
 
 ![image](https://github.com/user-attachments/assets/6416553c-1066-4f05-ab0e-8e4e40f8256a)
 
-6. Compile and run (F5)
+6. Compile and run (press F5)
 
 ![image](https://github.com/user-attachments/assets/0e85b353-d0f5-47f5-ab67-eb40d28792f1)
 
