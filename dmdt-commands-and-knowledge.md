@@ -19,6 +19,7 @@ golf/passat old VC
         3       window          800  x 480      2               ---
 
 
+dmdt gs
 
 	root@mmx:/mnt/app/root> export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/mnt/app/armle/usr/lib:/eso/lib:/mnt/app/root/lib-target:/eso/production
 	root@mmx:/mnt/app/root> /eso/bin/apps/dmdt gs
@@ -202,3 +203,23 @@ golf/passat old VC
 	 -----------------------------------
 	  16 (DISPLAYABLE_HMI)
 	  22 (DISPLAYABLE_MAP_3D_INTERSECTION_VIEW)
+
+dmdt gs 
+
+	root@mmx:/eso/bin/apps> /eso/bin/apps/dmdt gs      
+	displaymanager reports the following system information:
+	 number of displayables: 8
+	 number of displays: 2
+	display 0:
+	 name: display0
+	 terminal: main
+	 size: 1280 x 640
+	 context id: 71
+	  16 (DISPLAYABLE_HMI)
+	  59 (DISPLAYABLE_EXTERNAL_SMARTPHONE)
+	display 1:
+	 name: <error>
+	 terminal: <error>
+	 size: 0 x 0
+	 context id: 70
+	  33 (DISPLAYABLE_KOMBI_MAP_VIEW)
