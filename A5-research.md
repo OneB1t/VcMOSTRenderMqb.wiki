@@ -463,3 +463,27 @@ displaymanager knows 86 contexts:
         -----------------------------------
                 16 (DISPLAYABLE_HMI)
                 59 (DISPLAYABLE_EXTERNAL_SMARTPHONE)
+
+
+
+
+#profile for ssh also working
+cat << "EOF" >> ~/.profile
+export PATH=/bin:/proc/boot:/sbin:/usr/bin:/usr/sbin:/mnt/app/armle/bin:/mnt/app/armle/sbin:/mnt/app/armle/usr/bin:/mnt/app/armle/usr/sbin:/fs/sda0/Toolbox/scripts:/mnt/app/media/gracenote/bin:/mnt/app/pkg/bin:/mnt/app/pkg/sbin:/mnt/app/pkg/usr/bin:/mnt/app/pkg/usr/sbin:/mnt/app/root:/eso/bin/apps/
+
+export LIBIMG_CFGFILE=/etc/imgprocessing.cfg
+export LD_LIBRARY_PATH=/mnt/app/root/lib-target:/eso/lib:/mnt/app/usr/lib:/mnt/app/armle/lib:/mnt/app/armle/lib/dll:/mnt/app/armle/usr/lib:/mnt/app/pkg/lib:/mnt/app/pkg/usr/lib
+
+export IPL_CONFIG_DIR=/etc/eso/production
+
+PS1='${USER}@mmx:${PWD}> '
+export PS1
+
+mount -uw /mnt/app
+mount -uw /mnt/system	
+export TERM='xterm-256color'
+
+export PACKAGESITE=http://pkgsrc.mibsolution.one/
+EOF
+
+. ~/.profile
