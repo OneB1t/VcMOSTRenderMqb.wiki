@@ -22,18 +22,17 @@ These values define where the VNC image appears on the screen. The system uses N
 Range: @-1.0@ (Left/Bottom) to @+1.0@ (Right/Top).
 
 Structure: 12 numbers representing 4 points (x, y, z) in counter-clockwise order:
+* Top-Left
+* Top-Right
+* Bottom-Right
+* Bottom-Left
 
-Top-Left
-Top-Right
-Bottom-Right
-Bottom-Left
 Z-Value: Always keep the 3rd value as @0.0@ (2D plane).
 
 Key breakdown:
 @landscapeVertices@ & @portraitVertices@
 
 X (1st number): Horizontal position (@-0.8@ is far left, @0.8@ is far right).
-
 Y (2nd number): Vertical position (@0.73@ is near top, @-0.63@ is near bottom).
 
 Example (Landscape):
@@ -54,7 +53,6 @@ Structure: 8 numbers representing 4 points (u, v).
 Important: In this specific code, the texture is flipped vertically.
 
 The Top-Left vertex gets the "Bottom" texture coordinate (@0.07@).
-
 The Bottom-Left vertex gets the "Top" texture coordinate (@1.0@).
 This flip corrects for standard image data usually being stored Top-to-Bottom while OpenGL expects Bottom-to-Top.
 
