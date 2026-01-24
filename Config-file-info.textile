@@ -70,4 +70,4 @@ bc. # Format: U1 V1 U2 V2 U3 V3 U4 V4
 Corresponds to: TL Vertex, TR Vertex, BR Vertex, BL Vertex
 landscapeTexCoords = 0.0 0.07 0.90 0.07 0.90 1.0 0.0 1.0
 
-This configuration crops the bottom 7% of the source image (@0.0@ to @0.07@) and the right 10% (@0.90@ to @1.0@) likely to remove artifacts or menu bars from the source VNC stream.
+This configuration crops the bottom 7% of the source image (@0.0@ to @0.07@) and the right 10% (@0.90@ to @1.0@) likely to remove menu bars from the source VNC stream.
