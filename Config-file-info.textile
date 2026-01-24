@@ -4,7 +4,7 @@ The file controls three main aspects: Window Size, Screen Position (Vertices), a
 
 h3. A. Window Dimensions
 
-These integers define the size of the application window on your VC.
+These integers define the size of the application window on your VC. It must be 800x480 for gen1 VC or 1010x376 for gen2.
 
 @windowWidth@: Width of the window in pixels.
 
