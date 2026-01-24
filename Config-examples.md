@@ -39,6 +39,7 @@ Examples provided by 奥莫 诺布 Thanks alot
 
 
 <img src="https://github.com/user-attachments/assets/ced04c30-13d0-4aa5-b60c-ee3e8fa2cc60" />
+
     landscapeVertices = -0.9 0.73 0.0 0.9 0.73 0.0 0.9 -0.77 0.0 -0.9 -0.77 0.0
     portraitVertices = -0.8 1.0 0.0 0.8 1.0 0.0 0.8 -0.67 0.0 -0.8 -0.67 0.0
     landscapeTexCoords = 0.0 0.02 0.98 0.02 0.98 1.0 0.0 1.0
