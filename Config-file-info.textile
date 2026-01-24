@@ -4,7 +4,7 @@ The file controls three main aspects: Window Size, Screen Position (Vertices), a
 
 h3. A. Window Dimensions
 
-These integers define the size of the application window on your PC.
+These integers define the size of the application window on your VC.
 
 @windowWidth@: Width of the window in pixels.
 
